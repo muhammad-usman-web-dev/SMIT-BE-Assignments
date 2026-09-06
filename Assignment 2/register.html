@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+    <a href="index.html" id="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+    <img id="logo" src="./images/logo.png" alt="SMIT Logo">
+
+    <h2>STUDENT REGISTRATION FORM</h2>
+
+    <div id="form">
+        <form>
+            <label class="form-label" for="first-name">FIRST NAME</label>
+            <input type="text" id="first-name" name="firstName" placeholder="Enter the First Name">
+            (max 30 characters a-z and A-Z)
+            <br><br>
+
+            <label class="form-label" for="last-name">LAST NAME</label>
+            <input type="text" id="last-name" name="lastName" placeholder="Enter the Last Name">
+            (max 30 characters a-z and A-Z)
+            <br><br>
+
+            <label class="form-label" for="date-of-birth">DATE OF BIRTH</label>
+            <input type="date" id="date-of-birth" name="dob">
+            <br><br>
+
+            <label class="form-label" for="email">EMAIL ID</label>
+            <input type="email" id="email" name="email" placeholder="Enter the Email Address">
+            <br><br>
+
+            <label class="form-label" for="mobile-number">MOBILE NUMBER</label>
+            <input type="text" id="mobile-number" name="mobile" placeholder="Enter the Mobile Number">
+            (10 Digits Numbers)
+            <br><br>
+
+            <label class="form-label">GENDER</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label class="form-label" for="address">ADDRESS</label>
+            <textarea id="address" name="address" rows="5" cols="40"></textarea>
+            <br><br>
+
+            <label class="form-label" for="city">CITY</label>
+            <input type="text" id="city" name="city" placeholder="Enter the City Name">
+            (max 30 characters a-z and A-Z)
+            <br><br>
+
+            <label class="form-label" for="pin-code">PIN CODE</label>
+            <input type="text" id="pin-code" name="pincode" placeholder="Enter the Pin Code">
+            (6 Digits Numbers)
+            <br><br>
+
+            <label class="form-label" for="state">STATE</label>
+            <input type="text" id="state" name="state" placeholder="Enter the State">
+            (max 30 characters a-z and A-Z)
+            <br><br>
+
+            <label class="form-label" for="country">COUNTRY</label>
+            <input type="text" id="country" name="country" placeholder="Enter the Country Name">
+            <br><br>
+
+            <label class="form-label">HOBBIES</label>
+            <input type="checkbox" id="drawing" name="hobbies" value="Drawing">
+            <label for="drawing">Drawing</label>
+
+            <input type="checkbox" id="singing" name="hobbies" value="Singing">
+            <label for="singing">Singing</label>
+
+            <input type="checkbox" id="dancing" name="hobbies" value="Dancing">
+            <label for="dancing">Dancing</label>
+
+            <input type="checkbox" id="sketching" name="hobbies" value="Sketching">
+            <label for="sketching">Sketching</label>
+            <br>
+
+            <label class="form-label"></label>
+            <input type="checkbox" id="others" name="hobbies" value="Others">
+            <label for="others">Others</label>
+
+            <input type="text" name="otherHobby">
+
+            <br><br>
+            <div class="qualification">
+                <label class="form-label">QUALIFICATION</label>
+                <table class="qualification-table">
+                    <tr>
+                        <td><b>SI.No.</b></td>
+                        <td><b>Examination</b></td>
+                        <td><b>Board</b></td>
+                        <td><b>Percentage</b></td>
+                        <td><b>Year of passing</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Class X</td>
+                        <td>
+                            <input type="text" name="classXBoard" maxlength="10">
+                        </td>
+                        <td>
+                            <input type="text" name="classXPercentage">
+                        </td>
+                        <td>
+                            <input type="text" name="classXYear">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Class XII</td>
+                        <td>
+                            <input type="text" name="classXIIBoard" maxlength="10">
+                        </td>
+                        <td>
+                            <input type="text" name="classXIIPercentage">
+                        </td>
+                        <td>
+                            <input type="text" name="classXIIYear">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Graduation</td>
+                        <td>
+                            <input type="text" name="graduationBoard" maxlength="10">
+                        </td>
+                        <td>
+                            <input type="text" name="graduationPercentage">
+                        </td>
+                        <td>
+                            <input type="text" name="graduationYear">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Masters</td>
+                        <td>
+                            <input type="text" name="mastersBoard" maxlength="10">
+                        </td>
+                        <td>
+                            <input type="text" name="mastersPercentage">
+                        </td>
+                        <td>
+                            <input type="text" name="mastersYear">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td>(10 char max)</td>
+                        <td>upto 2 decimal</td>
+                        <td></td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <br><br>
+
+            <label class="form-label" for="course">
+                COURSES<br>
+                APPLIED FOR
+            </label>
+
+            <select id="course" name="course">
+                <option value="">Select any course</option>
+                <option value="BCA">BCA</option>
+                <option value="B.A">B.A</option>
+                <option value="B.Sc">B.Sc</option>
+                <option value="B.Com">B.Com</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Graphic Designing">Graphic Designing</option>
+                <option value="AI">AI</option>
+            </select>
+
+            <br><br>
+            <label class="form-label" for="picture">
+                Upload your pic<br>
+                <span>(only .png, .jpg, .jpeg formats allow)</span>
+            </label>
+
+            <input type="file" id="picture" name="pic" accept=".png,.jpg,.jpeg">
+            <br>
+
+            <div id="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>Name: Muhammad Usman &nbsp;|&nbsp; Roll No: 895030</p>
+    </footer>
+</body>
+
+</html>

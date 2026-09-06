@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+.container {
+    text-align: center;
+}
+
+#reg,
+#log {
+    height: 500px;
+    width: 500px;
+    display: block;
+    margin: auto;
+}
+
+a {
+    font-size: 30px;
+    color: #551A8B;
+    font-weight: bold;
+}
+
+a:active {
+    color: red;
+}
+
+
+/* Registration Page */
+#back {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 70px;
+    height: 70px;
+
+    background-color: #4abd9b;
+    border-radius: 50%;
+
+    color: white;
+    font-size: 45px;
+    text-decoration: none;
+}
+
+/* Logo */
+#logo {
+    height: 100px;
+    display: block;
+    margin: auto;
+}
+
+/* Heading */
+h2 {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#form {
+    width: 900px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+/* Form Labels */
+.form-label {
+    display: inline-block;
+    width: 250px;
+    vertical-align: top;
+}
+
+/* Qualification */
+.qualification {
+    display: flex;
+    align-items: flex-start;
+}
+
+.qualification-table {
+    border-collapse: collapse;
+}
+
+.qualification-table td {
+    padding: 3px 6px;
+}
+
+/* Buttons */
+#buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#buttons input {
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+
+
+/* Login Form */
+#login-form {
+    width: 400px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+.login-label {
+    display: inline-block;
+    width: 100px;
+    margin-left: 55px;
+}
+
+#login-buttons {
+    text-align: center;
+}
+
+#login-buttons input {
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
