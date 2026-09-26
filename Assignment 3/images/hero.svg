@@ -1,0 +1,80 @@
+<svg width="600" height="480" viewBox="0 0 600 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 1. Orbit Ellipses (Thin Black Outer Wire Rings) -->
+  <g stroke="#191A23" stroke-width="1.6" fill="none">
+    <!-- Outer loop -->
+    <ellipse cx="295" cy="255" rx="255" ry="85" transform="rotate(-28 295 255)"/>
+    <!-- Middle loop -->
+    <ellipse cx="295" cy="255" rx="238" ry="72" transform="rotate(-28 295 255)"/>
+    <!-- Inner loop -->
+    <ellipse cx="295" cy="255" rx="218" ry="58" transform="rotate(-28 295 255)"/>
+  </g>
+
+  <!-- 2. Solid Black Circle (Top-Left) -->
+  <circle cx="108" cy="78" r="20" fill="#191A23"/>
+
+  <!-- 3. Small Lime Green Sphere (Top-Left Orbit) -->
+  <circle cx="150" cy="115" r="13" fill="#B9FF66"/>
+
+  <!-- 4. Small Lime Green Sphere (Bottom Orbit) -->
+  <circle cx="395" cy="425" r="9" fill="#B9FF66"/>
+
+  <!-- 5. Large Black 4-Point Star (Bottom-Left) -->
+  <path d="M130 310 Q130 355 85 355 Q130 355 130 400 Q130 355 175 355 Q130 355 130 310 Z" fill="#191A23"/>
+
+  <!-- 6. Small Black 4-Point Star (Bottom-Center) -->
+  <path d="M305 418 Q305 433 290 433 Q305 433 305 448 Q305 433 320 433 Q305 433 305 418 Z" fill="#191A23"/>
+
+  <!-- 7. Megaphone Handle (Angled Black Rod) -->
+  <path d="M252 268 L285 368 C288 376 296 380 304 377 C312 374 316 365 313 357 L280 258 Z" fill="#191A23" stroke="#191A23" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- 8. Megaphone Body Assembly -->
+  <!-- Base Round Cap (White Dome with Outline) -->
+  <path d="M168 255 C152 268 154 288 170 298 C178 304 188 302 196 296 L184 250 C176 251 172 252 168 255 Z" fill="#FFFFFF" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Inner curve accent on dome -->
+  <path d="M163 272 C167 280 173 286 180 290" stroke="#191A23" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+  <!-- Base Joint Collar (Solid Black) -->
+  <path d="M184 250 L228 206 L248 284 L196 296 Z" fill="#191A23" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Middle Cone Sleeve (Signature Lime Green #B9FF66) -->
+  <path d="M228 206 L308 158 L324 262 L248 284 Z" fill="#B9FF66" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Main Flared Front Cone (Clean White) -->
+  <path d="M308 158 L370 45 L438 256 L324 262 Z" fill="#FFFFFF" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cone subtle outline detail -->
+  <path d="M386 110 C398 126 406 148 412 172" stroke="#191A23" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+  <!-- Megaphone Mouth / Front Opening Ellipse & 3D Core -->
+  <g transform="rotate(-30 380 160)">
+    <!-- Outer Bell Rim (White with Bold Black Border) -->
+    <ellipse cx="376" cy="160" rx="72" ry="122" fill="#FFFFFF" stroke="#191A23" stroke-width="3.5"/>
+    <!-- Inner Rim Depth Contour Line -->
+    <ellipse cx="370" cy="160" rx="60" ry="105" fill="#FFFFFF" stroke="#191A23" stroke-width="1.8"/>
+    
+    <!-- 3D Inner Speaker Core Cylinder (Black Shadow Side + Lime Green Face) -->
+    <path d="M365 135 L400 135 L400 185 L365 185 Z" fill="#191A23"/>
+    <ellipse cx="365" cy="160" rx="16" ry="26" fill="#191A23"/>
+    <ellipse cx="398" cy="160" rx="16" ry="26" fill="#B9FF66" stroke="#191A23" stroke-width="3"/>
+  </g>
+
+  <!-- 9. Floating Badge: Heart (Black Circle + White Heart) -->
+  <circle cx="430" cy="65" r="32" fill="#191A23"/>
+  <path d="M430 75 C416 64 414 52 422 48 C428 46 430 52 430 52 C430 52 432 46 438 48 C446 52 444 64 430 75 Z" fill="#FFFFFF"/>
+
+  <!-- 10. Floating Badge: Share (Lime Green Circle + Black Share Branches) -->
+  <circle cx="510" cy="72" r="30" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+  <circle cx="518" cy="63" r="4.5" fill="#191A23"/>
+  <circle cx="501" cy="72" r="4.5" fill="#191A23"/>
+  <circle cx="518" cy="81" r="4.5" fill="#191A23"/>
+  <line x1="504" y1="71" x2="515" y2="65" stroke="#191A23" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="504" y1="73" x2="515" y2="79" stroke="#191A23" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- 11. Floating Badge: Play Video (Black Circle + White Play Triangle) -->
+  <circle cx="502" cy="160" r="29" fill="#191A23"/>
+  <path d="M497 150 L512 160 L497 170 Z" fill="#FFFFFF"/>
+
+  <!-- 12. Floating Badge: Location Marker (Lime Green Circle + Black Map Pin) -->
+  <circle cx="488" cy="252" r="33" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+  <path d="M488 238 C481 238 476 243 476 249 C476 257 488 266 488 266 C488 266 500 257 500 249 C500 243 495 238 488 238 Z" fill="#191A23"/>
+  <circle cx="488" cy="248" r="4" fill="#B9FF66"/>
+</svg>
