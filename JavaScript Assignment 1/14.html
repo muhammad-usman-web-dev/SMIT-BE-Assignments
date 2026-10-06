@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript assigment chapter 14 to 16</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Assignment — Chapters 14 to 16 (Arrays)</h1>
+    <hr>
+
+    <!-- Question 1 -->
+    <h3>Question 1: Literal Notation Array</h3>
+    <script>
+        let studentNames = [];
+        document.write("Empty Array declared using literal notation.<br>");
+    </script>
+    <hr>
+
+    <!-- Question 2 -->
+    <h3>Question 2: Object Notation Array</h3>
+    <script>
+        let studentNamesObj = new Array();
+        document.write("Empty Array declared using object notation.<br>");
+    </script>
+    <hr>
+
+    <!-- Question 3 -->
+    <h3>Question 3: Strings Array</h3>
+    <script>
+        let stringsArray = ["Apple", "Banana", "Cherry", "Mango"];
+        document.write("Strings Array: " + stringsArray.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 4 -->
+    <h3>Question 4: Numbers Array</h3>
+    <script>
+        let numbersArray = [10, 20, 30, 40, 50];
+        document.write("Numbers Array: " + numbersArray.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 5 -->
+    <h3>Question 5: Boolean Array</h3>
+    <script>
+        let booleanArray = [true, false, true, false];
+        document.write("Boolean Array: " + booleanArray.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 6 -->
+    <h3>Question 6: Mixed Array</h3>
+    <script>
+        let mixedArray = ["Usman", 21, true, "Web Developer", 95.5];
+        document.write("Mixed Array: " + mixedArray.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 7 -->
+    <h3>Question 7: Qualifications in Pakistan</h3>
+    <script>
+        let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+        document.write("<h2>Qualifications:</h2>");
+        document.write("<ol>");
+        for (let i = 0; i < qualifications.length; i++) {
+            document.write("<li>" + qualifications[i] + "</li>");
+        }
+        document.write("</ol>");
+    </script>
+    <hr>
+
+    <!-- Question 8 -->
+    <h3>Question 8: Students Scores & Percentages</h3>
+    <script>
+        let students = ["Michael", "John", "Tony"];
+        let scores = [320, 230, 480];
+        let totalMarks = 500;
+
+        for (let i = 0; i < students.length; i++) {
+            let percentage = (scores[i] / totalMarks) * 100;
+            document.write("Score of " + students[i] + " is " + scores[i] + ". Percentage: " + percentage + "%<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 9 -->
+    <h3>Question 9: Colors Array Manipulation</h3>
+    <script>
+        let colors = ["Red", "Green", "Blue"];
+        document.write("<strong>Initial Colors:</strong> " + colors.join(", ") + "<br><br>");
+
+        // a. Add color to beginning
+        let firstColor = prompt("Enter a color to add at the beginning:", "Yellow");
+        colors.unshift(firstColor);
+        document.write("<strong>After adding to beginning:</strong> " + colors.join(", ") + "<br>");
+
+        // b. Add color to end
+        let lastColor = prompt("Enter a color to add at the end:", "Purple");
+        colors.push(lastColor);
+        document.write("<strong>After adding to end:</strong> " + colors.join(", ") + "<br>");
+
+        // c. Add two colors to beginning
+        colors.unshift("Pink", "Orange");
+        document.write("<strong>After adding two colors to beginning:</strong> " + colors.join(", ") + "<br>");
+
+        // d. Delete first color
+        colors.shift();
+        document.write("<strong>After deleting first color:</strong> " + colors.join(", ") + "<br>");
+
+        // e. Delete last color
+        colors.pop();
+        document.write("<strong>After deleting last color:</strong> " + colors.join(", ") + "<br>");
+
+        // f. Add color at specific index
+        let addIndex = Number(prompt("Enter index to insert color:", "2"));
+        let newColorName = prompt("Enter color name to insert:", "Cyan");
+        colors.splice(addIndex, 0, newColorName);
+        document.write("<strong>After adding at index " + addIndex + ":</strong> " + colors.join(", ") + "<br>");
+
+        // g. Delete colors from specific index
+        let deleteIndex = Number(prompt("Enter index to delete color(s) from:", "1"));
+        let deleteCount = Number(prompt("How many colors do you want to delete?", "1"));
+        colors.splice(deleteIndex, deleteCount);
+        document.write("<strong>After deleting from index " + deleteIndex + ":</strong> " + colors.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 10 -->
+    <h3>Question 10: Sorting Student Scores</h3>
+    <script>
+        let studentScores = [320, 230, 480, 120];
+        document.write("Scores of Students: " + studentScores.join(", ") + "<br>");
+
+        studentScores.sort(function (a, b) {
+            return a - b;
+        });
+        document.write("Ordered Scores of Students: " + studentScores.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 11 -->
+    <h3>Question 11: Cities & Selected Cities</h3>
+    <script>
+        let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+        let selectedCities = cities.slice(2, 4);
+
+        document.write("<strong>Cities list:</strong><br>" + cities.join(", ") + "<br><br>");
+        document.write("<strong>Selected cities list:</strong><br>" + selectedCities.join(", ") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 12 -->
+    <h3>Question 12: Array Join</h3>
+    <script>
+        let myCat = ["This ", " is ", " my ", " cat"];
+        document.write("<strong>Array:</strong><br>" + myCat.join(",") + "<br><br>");
+        document.write("<strong>String:</strong><br>" + myCat.join("") + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 13 -->
+    <h3>Question 13: FIFO (First In First Out)</h3>
+    <script>
+        let fifoQueue = [];
+        fifoQueue.push("keyboard");
+        fifoQueue.push("mouse");
+        fifoQueue.push("printer");
+        fifoQueue.push("monitor");
+
+        document.write("<strong>Devices:</strong><br>" + fifoQueue.join(", ") + "<br><br>");
+        document.write("Out:<br>" + fifoQueue.shift() + "<br>");
+        document.write("Out:<br>" + fifoQueue.shift() + "<br>");
+        document.write("Out:<br>" + fifoQueue.shift() + "<br>");
+        document.write("Out:<br>" + fifoQueue.shift() + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 14 -->
+    <h3>Question 14: LIFO (Last In First Out)</h3>
+    <script>
+        let lifoStack = [];
+        lifoStack.push("keyboard");
+        lifoStack.push("mouse");
+        lifoStack.push("printer");
+        lifoStack.push("monitor");
+
+        document.write("<strong>Devices:</strong><br>" + lifoStack.join(", ") + "<br><br>");
+        document.write("Out:<br>" + lifoStack.pop() + "<br>");
+        document.write("Out:<br>" + lifoStack.pop() + "<br>");
+        document.write("Out:<br>" + lifoStack.pop() + "<br>");
+        document.write("Out:<br>" + lifoStack.pop() + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 15 -->
+    <h3>Question 15: Phone Manufacturers Dropdown</h3>
+    <script>
+        let phoneManufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+        document.write("<select>");
+        document.write("<option disabled selected>Select Manufacturer</option>");
+        for (let i = 0; i < phoneManufacturers.length; i++) {
+            document.write("<option value='" + phoneManufacturers[i] + "'>" + phoneManufacturers[i] + "</option>");
+        }
+        document.write("</select><br>");
+    </script>
+
+</body>
+
+</html>

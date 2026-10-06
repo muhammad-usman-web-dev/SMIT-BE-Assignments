@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript assigment chapter 9 to 11</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Assignment — Chapters 9 to 11 (User Input & Conditional Statement)</h1>
+    <hr>
+
+    <!-- Question 1 -->
+    <h3>Question 1: City Name</h3>
+    <script>
+        let city = prompt("Enter your city name:", "Karachi");
+
+        if (city && city.toLowerCase() === "karachi") {
+            document.write("Welcome to city of lights<br>");
+        } else {
+            document.write("Welcome to " + city + "<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 2 -->
+    <h3>Question 2: Gender Greeting</h3>
+    <script>
+        let gender = prompt("Enter your gender (male/female):", "male");
+
+        if (gender && gender.toLowerCase() === "male") {
+            document.write("Good Morning Sir.<br>");
+        } else if (gender && gender.toLowerCase() === "female") {
+            document.write("Good Morning Ma'am.<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 3 -->
+    <h3>Question 3: Traffic Signal</h3>
+    <script>
+        let signalColor = prompt("Enter traffic signal color (Red/Yellow/Green):", "Red");
+
+        if (signalColor) {
+            let color = signalColor.toLowerCase();
+            if (color === "red") {
+                document.write("Must Stop<br>");
+            } else if (color === "yellow") {
+                document.write("Ready to move<br>");
+            } else if (color === "green") {
+                document.write("Move now<br>");
+            } else {
+                document.write("Invalid signal color<br>");
+            }
+        }
+    </script>
+    <hr>
+
+    <!-- Question 4 -->
+    <h3>Question 4: Fuel Check</h3>
+    <script>
+        let remainingFuel = Number(prompt("Enter remaining fuel in car (in litres):", "0.2"));
+
+        if (remainingFuel < 0.25) {
+            document.write("Please refill the fuel in your car<br>");
+        } else {
+            document.write("Fuel level is sufficient<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 5 -->
+    <h3>Question 5: Record Outputs</h3>
+    <script>
+        // a.
+        var a = 4;
+        if (++a === 5) {
+            alert("given condition for variable a is true");
+        }
+
+        // b.
+        var b = 82;
+        if (b++ === 83) {
+            alert("given condition for variable b is true");
+        }
+
+        // c.
+        var c = 12;
+        if (c++ === 13) {
+            alert("condition 1 is true");
+        }
+        if (c === 13) {
+            alert("condition 2 is true");
+        }
+        if (++c < 14) {
+            alert("condition 3 is true");
+        }
+        if (c === 14) {
+            alert("condition 4 is true");
+        }
+
+        // d.
+        var materialCost = 20000;
+        var laborCost = 2000;
+        var totalCost = materialCost + laborCost;
+        if (totalCost === laborCost + materialCost) {
+            alert("The cost equals");
+        }
+
+        // e.
+        if (true) {
+            alert("True");
+        }
+        if (false) {
+            alert("False");
+        }
+
+        // f.
+        if ("car" < "cat") {
+            alert("car is smaller than cat");
+        }
+    </script>
+    <p>Question 5 alerts executed (Conditions a, c(2, 4), d, e(True), and f are true).</p>
+    <hr>
+
+    <!-- Question 6 -->
+    <h3>Question 6: Marks Sheet</h3>
+    <script>
+        let marks1 = Number(prompt("Enter marks obtained in Subject 1:", "75"));
+        let marks2 = Number(prompt("Enter marks obtained in Subject 2:", "80"));
+        let marks3 = Number(prompt("Enter marks obtained in Subject 3:", "65"));
+        let totalMarks = Number(prompt("Enter total marks:", "300"));
+
+        let marksObtained = marks1 + marks2 + marks3;
+        let percentage = (marksObtained / totalMarks) * 100;
+        let grade = "";
+        let remarks = "";
+
+        if (percentage >= 80) {
+            grade = "A-one";
+            remarks = "Excellent";
+        } else if (percentage >= 70) {
+            grade = "A";
+            remarks = "Good";
+        } else if (percentage >= 60) {
+            grade = "B";
+            remarks = "You need to improve";
+        } else {
+            grade = "Fail";
+            remarks = "Sorry";
+        }
+
+        document.write("<h2>Marks Sheet</h2>");
+        document.write("Total marks : " + totalMarks + "<br>");
+        document.write("Marks obtained : " + marksObtained + "<br>");
+        document.write("Percentage : " + percentage.toFixed(2) + "%<br>");
+        document.write("Grade : " + grade + "<br>");
+        document.write("Remarks : " + remarks + "<br>");
+    </script>
+    <hr>
+
+    <!-- Question 7 -->
+    <h3>Question 7: Guess Game</h3>
+    <script>
+        let secretNum = 7;
+        let userGuess = Number(prompt("Guess the secret number (ranging from 1 to 10):", "7"));
+
+        if (userGuess === secretNum) {
+            document.write("Bingo! Correct answer<br>");
+        } else if (userGuess + 1 === secretNum || userGuess - 1 === secretNum) {
+            document.write("Close enough to the correct answer<br>");
+        } else {
+            document.write("Wrong guess! Secret number was " + secretNum + "<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 8 -->
+    <h3>Question 8: Divisibility by 3</h3>
+    <script>
+        let testNum = Number(prompt("Enter a number to check if it is divisible by 3:", "9"));
+
+        if (testNum % 3 === 0) {
+            document.write(testNum + " is divisible by 3<br>");
+        } else {
+            document.write(testNum + " is not divisible by 3<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 9 -->
+    <h3>Question 9: Even or Odd</h3>
+    <script>
+        let checkNum = Number(prompt("Enter a number to check even/odd:", "4"));
+
+        if (checkNum % 2 === 0) {
+            document.write(checkNum + " is an even number<br>");
+        } else {
+            document.write(checkNum + " is an odd number<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 10 -->
+    <h3>Question 10: Temperature Checker</h3>
+    <script>
+        let temperature = Number(prompt("Enter temperature in &deg;C:", "32"));
+
+        if (temperature > 40) {
+            document.write("It is too hot outside.<br>");
+        } else if (temperature > 30) {
+            document.write("The Weather today is Normal.<br>");
+        } else if (temperature > 20) {
+            document.write("Today's Weather is cool.<br>");
+        } else if (temperature > 10) {
+            document.write("OMG! Today's weather is so Cool.<br>");
+        } else {
+            document.write("It is freezing outside.<br>");
+        }
+    </script>
+    <hr>
+
+    <!-- Question 11 -->
+    <h3>Question 11: Simple Calculator</h3>
+    <script>
+        let firstNumber = Number(prompt("Enter first number:", "10"));
+        let secondNumber = Number(prompt("Enter second number:", "5"));
+        let operation = prompt("Enter operation (+, -, *, /, %):", "+");
+        let result;
+
+        if (operation === "+") {
+            result = firstNumber + secondNumber;
+        } else if (operation === "-") {
+            result = firstNumber - secondNumber;
+        } else if (operation === "*") {
+            result = firstNumber * secondNumber;
+        } else if (operation === "/") {
+            result = firstNumber / secondNumber;
+        } else if (operation === "%") {
+            result = firstNumber % secondNumber;
+        } else {
+            result = "Invalid operator";
+        }
+
+        document.write(firstNumber + " " + operation + " " + secondNumber + " = " + result + "<br>");
+    </script>
+
+</body>
+
+</html>
